@@ -1,0 +1,179 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+}
+
+/* Main Container */
+
+.faculty-container{
+    width:90%;
+    margin:20px auto;
+}
+
+/* Header */
+
+.faculty-header{
+
+    background:#0d6efd;
+
+    color:white;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:15px 30px;
+
+    border-radius:8px;
+
+    box-shadow:0 2px 8px rgba(0,0,0,.2);
+
+}
+
+.faculty-header h2{
+
+    font-size:28px;
+
+}
+
+.faculty-header button{
+
+    background:white;
+
+    color:#0d6efd;
+
+    border:none;
+
+    padding:10px 20px;
+
+    border-radius:5px;
+
+    cursor:pointer;
+
+    font-weight:bold;
+
+}
+
+.faculty-header button:hover{
+
+    background:#e9ecef;
+
+}
+
+/* Title */
+
+.faculty-title{
+
+    margin:25px 0;
+
+    color:#333;
+
+}
+
+/* Card */
+
+.faculty-card{
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:10px;
+
+    box-shadow:0 2px 8px rgba(0,0,0,.15);
+
+}
+
+.faculty-card h3{
+
+    color:#0d6efd;
+
+    margin-bottom:20px;
+
+}
+
+/* Inputs */
+
+.faculty-card select,
+.faculty-card input,
+.faculty-card textarea{
+
+    width:100%;
+
+    padding:12px;
+
+    margin-bottom:15px;
+
+    border:1px solid #ccc;
+
+    border-radius:5px;
+
+    font-size:15px;
+
+}
+
+.faculty-card textarea{
+
+    resize:none;
+
+}
+
+/* Save Button */
+
+.save-btn{
+
+    width:100%;
+
+    background:#198754;
+
+    color:white;
+
+    border:none;
+
+    padding:12px;
+
+    border-radius:5px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+    font-weight:bold;
+
+}
+
+.save-btn:hover{
+
+    background:#157347;
+
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    .faculty-container{
+
+        width:95%;
+
+    }
+
+    .faculty-header{
+
+        flex-direction:column;
+
+        gap:15px;
+
+        text-align:center;
+
+    }
+
+}
